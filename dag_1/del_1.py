@@ -2,7 +2,7 @@ num_count = {
     
 }
 
-with open("../input.txt", mode="r", encoding="utf-8") as file:
+with open("input.txt", mode="r", encoding="utf-8") as file:
     for line in file:
         line = line.strip()
         print(line)
